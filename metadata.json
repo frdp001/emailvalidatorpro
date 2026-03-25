@@ -1,0 +1,5 @@
+{
+  "name": "EmailValidator Pro",
+  "description": "Professional email validation tool with syntax, DNS, and disposable email checks, inspired by DeBounce.",
+  "requestFramePermissions": []
+}
